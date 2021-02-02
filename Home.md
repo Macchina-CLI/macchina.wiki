@@ -12,7 +12,9 @@ modify its output or hide its elements.
 - `--palette` or `-p` argument tells Macchina to display a palette, using your theme's colorscheme
 - `--no-color` or `-n` argument tells Macchina not to use colors
 - `--color` or `-c` argument followed by a color, tells Macchina to display a color of your choice, e.g. `macchina --color blue` will display the keys in blue
-  _Supported colors_: `red`, `green`, `blue`, `magenta`, `yellow`, `cyan`, `black`, `white`
+
+  _Supported colors_: red, green, blue, magenta, yellow, cyan, black, white
+
 - `--random-color` or `-r` argument lets Macchina take control of the coloring, it'll pick a different color for you everytime you run the program
 - `--hide` or `-H` argument followed by an element tells macchina to hide an element or more or all of them if you're into that
   _Hideable elements_: `host`, `os`, `kern`, `pkgs`, `sh`, `term`, `cpu`, `mem`, `up`, `bat`
