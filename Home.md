@@ -17,7 +17,9 @@ modify its output or hide its elements.
 
 - `--random-color` or `-r` argument lets Macchina take control of the coloring, it'll pick a different color for you everytime you run the program
 - `--hide` or `-H` argument followed by an element tells macchina to hide an element or more or all of them if you're into that
-  _Hideable elements_: `host`, `os`, `kern`, `pkgs`, `sh`, `term`, `cpu`, `mem`, `up`, `bat`
+
+  _Hideable elements_: host, os, kern, pkgs, sh, term, cpu, mem, up, bat
+
 - `--short-sh` or `-s` tells Macchina to display the name of the active shell, rather than its path
 - `--help` or `-h` in case you ever forget an argument or want to know more about the inner workings of Macchina
 - `--version` or `-v` prints out the version number
