@@ -16,6 +16,9 @@ modify its output or hide its elements.
   _Supported colors_: red, green, blue, magenta, yellow, cyan, black, white
 
 - `--random-color` or `-r` argument lets Macchina take control of the coloring, it'll pick a different color for you everytime you run the program
+- `--bar` turns values into bars, sort of like a progress bar, this is only available for memory usage and battery percentage.
+- `--theme <theme_name>` changes the default theme to the specified one (alt, giraffe)
+- `--padding <amount>` changes the default padding to the specified one (accepts unsigned integers)
 - `--hide` or `-H` argument followed by an element tells macchina to hide an element or more or all of them if you're into that
 
   _Hideable elements_: host, os, kern, pkgs, sh, term, cpu, mem, up, bat
