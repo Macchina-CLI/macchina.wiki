@@ -1,3 +1,9 @@
+### Platform Support
+- Linux
+- NetBSD
+
+***
+
 ### Macchina can be installed from:
 
 - [AUR](https://aur.archlinux.org/packages/macchina/)
