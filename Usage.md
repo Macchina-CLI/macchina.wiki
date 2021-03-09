@@ -1,4 +1,4 @@
-| Option (__long__)  | Option (__short__)  | Description   |
+| Long Option  | Short Option  | Description   |
 |---|---|---|
 | --help  | -h  | Print help text  |
 | --debug  | -d   | Print debug information, lists any elements that failed to fetch  |
