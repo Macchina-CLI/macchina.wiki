@@ -33,7 +33,7 @@ cd macchina
 cargo build --release
 ```
 
-Run the newly built (optimized for size) binary: 
+Run the newly built (optimized) binary: 
 ```
 cargo run
 ```
