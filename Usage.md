@@ -10,7 +10,7 @@
 | --random-color | -r | Let Macchina pick a random key color for you |
 | --theme [theme] | -t [theme] | Specify the theme |
 | --bar | -b | Display bars instead of values for keys that support it |
-| --hide [element] | -H [element] | Hide the specified elements e.g. kernel, uptime, etc. |
+| --hide [element] | -H [element] | Hide the specified elements e.g. kernel, up, host, etc. |
 | --show-only [element] | -X [element] | Show only the specified elements |
 | --padding [amount] | -P [amount] | Specify the amount of left padding to use e.g. 1, 2, 3, etc. |
 | --spacing [amount] | -s [amount] | Specify the amount of spacing to use e.g. 1, 2, 3, etc. |
