@@ -6,7 +6,7 @@
 | --palette  | -p   | Display the palette   |
 | --no-color | -n | Disable colors |
 | --color `color` | -c `color` | Specify the key color |
-| --separator-color [color] | -C <color> | Specify the separator color |
+| --separator-color `color` | -C `color` | Specify the separator color |
 | --random-color | -r | Let Macchina pick a random key color for you |
 | --theme `theme` | -t `theme` | Specify the theme |
 | --bar | -b | Display bars instead of values for keys that support it |
