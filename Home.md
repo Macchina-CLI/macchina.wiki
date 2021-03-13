@@ -1,4 +1,5 @@
 Hey there and welcome to _Macchina's_ Wiki!
+
 It's editable, so if you'd like to make a change, go right ahead.
 
 ## Table of Contents
