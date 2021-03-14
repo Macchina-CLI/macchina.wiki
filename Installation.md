@@ -1,6 +1,7 @@
 ### Platform Support
 - Linux
 - NetBSD
+- macOS
 
 ***
 
