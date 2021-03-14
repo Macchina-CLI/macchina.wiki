@@ -6,3 +6,4 @@ It's editable, so if you'd like to make a change, go right ahead.
 - [Dependencies](https://github.com/grtcdr/macchina/wiki/Dependencies)
 - [Installation](https://github.com/grtcdr/macchina/wiki/Installation)
 - [Usage](https://github.com/grtcdr/macchina/wiki/Usage)
+- [Usage](https://github.com/grtcdr/macchina/wiki/Themes)
