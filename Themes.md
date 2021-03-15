@@ -1,4 +1,4 @@
-Macchina v0.5.9 or older:
+## Macchina v0.5.9 or older:
 
 _Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
 
@@ -8,7 +8,7 @@ _Macchina_ has some great themes for you that you can switch between at any time
 | alt  | Keys are 3 letters long and bars are squared  |
 | long  | Long key names and bars are angled  |
 
-Macchina v0.6.0:
+## Macchina v0.6.0:
 
 _Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
 
