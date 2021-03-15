@@ -1,6 +1,5 @@
-## Macchina v0.5.9 or older:
-
 _Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
+## Macchina v0.5.9 or older:
 
 | Theme (case-sensitive) | Description  |
 |---|---|
@@ -9,8 +8,6 @@ _Macchina_ has some great themes for you that you can switch between at any time
 | long  | Long key names and bars are angled  |
 
 ## Macchina v0.6.0:
-
-_Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
 
 | Theme (case-sensitive) | Description  |
 |---|---|
