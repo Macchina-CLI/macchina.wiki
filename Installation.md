@@ -27,12 +27,13 @@
 ***
 
 ### Building from source:
-Clone and build:
+1. Clone:
 ```
 git clone https://github.com/grtcdr/macchina
 cd macchina
 ```
 
+2. Building: 
 To produce an optimized binary, run:
 ```
 cargo build --release
@@ -43,7 +44,7 @@ To produce an unoptimized binary, run:
 cargo build
 ```
 
-Run the newly built (optimized) binary: 
+3. Run it!
 ```
 cargo run
 ```
