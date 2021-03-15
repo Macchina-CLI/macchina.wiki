@@ -1,4 +1,4 @@
-_Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
+_Macchina_ offers built-in themes that you can switch between at any time using `--theme <Theme>`
 
 # Macchina v0.5.9 and older:
 
