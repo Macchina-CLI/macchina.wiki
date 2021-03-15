@@ -15,7 +15,7 @@ Below is a list of the supported package managers:
 |  Platform     |      Support       |
 | :-:           |        :-:         |
 | Homebrew      |        ✅          |
-| Pacman        |        ✅          |
+| Pacman <sup>[1]</sup> | ✅         |
 | Portage       |        ✅          |
 | APT           |        ✅          |
 | XBPS          |        ✅          |
