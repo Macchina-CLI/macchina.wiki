@@ -15,8 +15,8 @@ Below is a list of the supported package managers:
 |  Platform     |      Support       |
 | :-:           |        :-:         |
 | Homebrew      |        ✅          |
-| Pacman <sup>[1]</sup> | ✅         |
-| Portage       |        ✅          |
+| Pacman        |        ✅          |
+| Portage <sup>[[1]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> |        ✅          |
 | APT           |        ✅          |
 | XBPS          |        ✅          |
 | pkgsrc        |        ✅          |
