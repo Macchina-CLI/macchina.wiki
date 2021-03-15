@@ -1,5 +1,5 @@
 _Macchina_ has some great themes for you that you can switch between at any time using `--theme <Theme>`
-## Macchina v0.5.9 or older:
+## Macchina v0.5.9 and older:
 
 | Theme (case-sensitive) | Description  |
 |---|---|
