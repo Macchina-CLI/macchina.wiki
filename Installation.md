@@ -31,7 +31,16 @@ Clone and build:
 ```
 git clone https://github.com/grtcdr/macchina
 cd macchina
+```
+
+To produce an optimized binary, run:
+```
 cargo build --release
+```
+
+To produce an unoptimized binary, run:
+```
+cargo build
 ```
 
 Run the newly built (optimized) binary: 
