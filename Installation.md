@@ -33,7 +33,8 @@ git clone https://github.com/grtcdr/macchina
 cd macchina
 ```
 
-2. Building: 
+2. Build:
+
 To produce an optimized binary, run:
 ```
 cargo build --release
