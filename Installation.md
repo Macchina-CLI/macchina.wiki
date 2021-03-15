@@ -35,12 +35,12 @@ cd macchina
 
 2. Build:
 
-To produce an optimized binary, run:
+- To produce an optimized binary, run:
 ```
 cargo build --release
 ```
 
-To produce an unoptimized binary, run:
+- To produce an unoptimized binary, run:
 ```
 cargo build
 ```
