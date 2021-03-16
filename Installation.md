@@ -1,3 +1,7 @@
+### Prebuilt binaries
+Macchina offers prebuilt binaries for GNU/Linux, macOS and Windows.
+Download them from the [releases page](https://github.com/grtcdr/macchina/releases).
+
 ### Macchina can be installed from:
 
 - [AUR](https://aur.archlinux.org/packages/macchina/)
