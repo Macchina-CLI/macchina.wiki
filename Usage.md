@@ -5,11 +5,11 @@
 | --version  | -V  | | Print the version number  |
 | --palette  | -p   | | Display the palette   |
 | --no-color | -n | | Disable colors |
-| --short-uptime | -U | Shorten uptime output |
-| --short-shell | -S | Shorten shell output |
+| --short-uptime | -U | | Shorten uptime output |
+| --short-shell | -S | | Shorten shell output |
 | --separator-color | -C | `color` | Specify the separator color |
 | --random-color | -r | | Let Macchina pick a random key color for you |
-| --bar | -b | Display bars instead of values for keys that support it |
+| --bar | -b | | Display bars instead of values for keys that support it |
 | --hide | -H | `element`  |Hide the specified elements e.g. kernel, up, host, etc. |
 | --color | -c  | `color` | Specify the key color |
 | --theme | -t |  `theme` | Specify the theme |
