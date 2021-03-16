@@ -20,5 +20,6 @@ Below is a list of the supported package managers:
 | APT           |        ✅          |
 | XBPS          |        ✅          |
 | pkgsrc        |        ✅          |
+| apk           |        ✅          |
 | eopkg         |                    |
 | dnf           |                    |
