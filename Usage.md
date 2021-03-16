@@ -15,5 +15,5 @@
 | --theme | -t |  `theme` | Specify the theme |
 | --padding | -P | `amount` | Specify the amount of left padding to use e.g. 1, 2, 3, etc. |
 | --spacing | -s | `amount` | Specify the amount of spacing to use e.g. 1, 2, 3, etc. |
-| --hide | -H | `element`  |Hide the specified elements e.g. kernel, up, host, etc. |
+| --hide | -H | `element`  |Hide the specified elements e.g. Kernel, Uptime, Host, etc. |
 | --show-only | -X | `element`  | Show only the specified elements |
