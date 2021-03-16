@@ -1,7 +1,8 @@
 ### Platform Support
-- Linux
+- GNU/Linux
 - NetBSD
 - macOS
+- Windows _(Partial)_
 
 ***
 
