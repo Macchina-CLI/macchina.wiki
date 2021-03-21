@@ -1,8 +1,10 @@
 | Long Option  | Short Option  | Takes value | Description   |
 |---|---|---|---|
 | --help  | -h  | | Print help text  |
-| --debug  | -d   | | Print debug information, lists any elements that failed to fetch  |
+| --doctor  |    | | Checks the system for failures  |
 | --version  | -V  | | Print the version number  |
+| --no-ascii  |    | | Removes the ascii art  |
+| --no-box  |    | | Removes the box surrounding system information  |
 | --palette  | -p   | | Display the palette   |
 | --no-color | -n | | Disable colors |
 | --short-uptime | -U | | Shorten uptime output |
