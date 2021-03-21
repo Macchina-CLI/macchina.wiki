@@ -15,5 +15,5 @@ _Macchina_ offers built-in themes that you can switch between at any time using 
 | Hydrogen  | Default theme |
 | Helium  | Keys are 3 letters long and bars are squared  |
 | Lithium  | Long key names and bars are angled  |
-| Emojis  | Emojis :monkey_face:   |
+| Emojis  | Emojis :)   |
 
