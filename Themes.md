@@ -10,7 +10,7 @@ _Macchina_ offers built-in themes that you can switch between at any time using 
 
 # Macchina v0.6.0:
 
-| Theme (case-sensitive) | Description  |
+| Theme | Description  |
 |---|---|
 | Hydrogen  | Default theme |
 | Helium  | Keys are 3 letters long and bars are squared  |
