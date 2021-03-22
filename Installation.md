@@ -14,7 +14,7 @@ Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases)
   pkgin install macchina
   ```
 
-- crates.io
+- 📦 crates.io
   ```
   cargo install macchina
   ```
