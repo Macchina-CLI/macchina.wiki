@@ -2,19 +2,19 @@
 Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases) for __GNU/Linux__, __macOS__ and __Windows__.
 ### Macchina can be installed from:
 
-- [AUR](https://aur.archlinux.org/packages/macchina/)
+- AUR
   ```
   git clone https://aur.archlinux.org/macchina.git
   cd macchina
   makepkg -si
   ```
 
-- [NetBSD](https://pkgsrc.se/sysutils/macchina)
+- NetBSD
   ```
   pkgin install macchina
   ```
 
-- [crates.io](https://crates.io/crates/macchina)
+- crates.io
   ```
   cargo install macchina
   ```
