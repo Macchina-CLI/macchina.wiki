@@ -19,6 +19,11 @@ Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases)
   cargo install macchina
   ```
 
+- 🍻 Homebrew
+  ```bash
+  brew install Macchina-CLI/homebrew-tap/macchina
+  ```
+
 ***
 
 ### Building from source:
