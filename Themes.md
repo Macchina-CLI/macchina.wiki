@@ -1,6 +1,6 @@
 _Macchina_ offers built-in themes that you can switch between at any time using `--theme <Theme>`
 
-# Macchina v0.5.9 and older:
+# Macchina v0.6.0 and older:
 
 | Theme (case-sensitive) | Description  |
 |---|---|
@@ -8,7 +8,7 @@ _Macchina_ offers built-in themes that you can switch between at any time using 
 | alt  | Keys are 3 letters long and bars are squared  |
 | long  | Long key names and bars are squared  |
 
-# Macchina v0.6.0:
+# Macchina v0.6.1:
 
 | Theme | Description  |
 |---|---|
