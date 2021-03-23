@@ -12,6 +12,7 @@
 | --random-color | -r | | Picks a random key color for you |
 | --random-sep-color | -R | | Picks a random separator color for you |
 | --bar | -b | | Display bars instead of values for keys that support it |
+| --box-title | | `title` | Specify the title of the box surrounding system information |
 | --color | -c  | `color` | Specify the key color |
 | --separator-color | -C | `color` | Specify the separator color |
 | --theme | -t |  `theme` | Specify the theme |
