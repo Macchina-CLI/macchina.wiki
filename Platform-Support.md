@@ -12,15 +12,15 @@ This table contains all the operating systems/platforms that _Macchina_ works on
 _Macchina_ can display how many packages you have installed on your system, and it does this by querying your package manager. \
 Below is a list of the supported package managers:
 
-|  Platform     |      Support       |
-| :-:           |        :-:         |
-| Homebrew      |        ✅          |
-| Pacman        |        ✅          |
-| Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> |        ✅          |
-| dpkg          |        ✅          |
-| XBPS          |        ✅          |
-| pkgsrc        |        ✅          |
-| apk           |        ✅          |
-| eopkg         |        ✅          |
-| rpm           |        ✅          |
-| Flatpak       |        ✅          |
+|  Package Manager     | Example Platform |      Support       |
+| :-:           | :-:  |      :-:         |
+| homebrew      | macOS   |    ✅          |
+| pacman        | Arch Linux   |    ✅          |
+| portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  |     ✅          |
+| dpkg          |  Ubuntu  |     ✅          |
+| xbps          |  Void Linux  |    ✅          |
+| pkgsrc        |   NetBSD  |   ✅          |
+| apk           |   Alpine Linux |     ✅          |
+| eopkg         |   Solus |     ✅          |
+| rpm           |   Fedora |     ✅          |
+| flatpak       |   Distro-agnostic |     ✅          |
