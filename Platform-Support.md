@@ -6,7 +6,7 @@ This table contains all the operating systems/platforms that _Macchina_ works on
 | GNU/Linux     |        ✅          |
 | NetBSD        |        ✅          |
 | macOS         |        ✅          |
-| Windows       |        Partial     |
+| Windows       |        80%     |
 
 # Package Manager Support <a name="pkgman-support"></a>
 _Macchina_ can display how many packages you have installed on your system, and it does this by querying your package manager. \
@@ -17,9 +17,10 @@ Below is a list of the supported package managers:
 | Homebrew      |        ✅          |
 | Pacman        |        ✅          |
 | Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> |        ✅          |
-| APT           |        ✅          |
+| dpkg          |        ✅          |
 | XBPS          |        ✅          |
 | pkgsrc        |        ✅          |
 | apk           |        ✅          |
-| eopkg         |                    |
-| dnf           |                    |
+| eopkg         |        ✅          |
+| rpm           |        ✅          |
+| Flatpak       |        ✅          |
