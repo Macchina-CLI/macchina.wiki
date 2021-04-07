@@ -23,7 +23,15 @@ Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases)
   ```bash
   brew install Macchina-CLI/homebrew-tap/macchina
   ```
-
+- OpenWrt
+  For openwrt you need to build from source.
+  You need to install [cross](https://github.com/rust-embedded/cross) and docker first.
+  ```bash
+  git clone https://github.com/macchina-cli/macchina
+  cd macchina
+  cross build --target mipsel-unknown-linux-musl --features=openwrt --release
+  scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
+  ```
 ***
 
 ### Building from source:
