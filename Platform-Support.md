@@ -9,8 +9,9 @@ This table contains all the operating systems/platforms that _Macchina_ works on
 | Windows       |        80%     |
 
 # Package Manager Support <a name="pkgman-support"></a>
-_Macchina_ can display how many packages you have installed on your system, and it does this by querying your package manager. \
-Below is a list of the supported package managers:
+_Macchina_ can display how many packages you have installed on your system, and it does in two ways:
+- The _more efficient_ way is to gather installed packages from your package manager's installation directory (if the package manager supports it, e.g. pacman, eopkg, Homebrew)
+- The _less efficient_ way is by directly querying the package manager, and this is less efficient because it requires calling specific commands.
 
 |  Package Manager     | Example Platform |      Support       |
 | :-:           | :-:  |      :-:         |
@@ -22,5 +23,6 @@ Below is a list of the supported package managers:
 | pkgsrc        |   NetBSD  |   ✅          |
 | apk           |   Alpine Linux |     ✅          |
 | eopkg         |   Solus |     ✅          |
-| rpm           |   Fedora |     ✅          |
-| flatpak       |   Distro-agnostic |     ✅          |
+| rpm           |   Fedora |     ✅      |
+| flatpak        |   Distro-agnostic | ✅ |
+| snap          |   Distro-agnostic | ✅ |
