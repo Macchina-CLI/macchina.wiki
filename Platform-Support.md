@@ -19,14 +19,14 @@ _Macchina_ can display how many packages you have installed on your system, and 
 
 |  Package Manager     | Example Platform |      Support       |
 | :-:           | :-:  |      :-:         |
-| homebrew      | macOS   |    ✅          |
-| pacman        | Arch Linux   |    ✅          |
-| portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  |     ✅          |
-| dpkg          |  Ubuntu  |     ✅          |
-| xbps          |  Void Linux  |    ✅          |
-| pkgsrc        |   NetBSD  |   ✅          |
-| apk           |   Alpine Linux |     ✅          |
-| eopkg         |   Solus |     ✅          |
-| rpm           |   Fedora |     ✅      |
-| flatpak        |   Distro-agnostic | ✅ |
-| snap          |   Distro-agnostic | ✅ |
+| Homebrew      | macOS   |    ✅          |
+| Pacman        | Arch Linux   |    ✅          |
+| Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  |     ✅          |
+| Dpkg          |  Ubuntu  |     ✅          |
+| Xbps          |  Void Linux  |    ✅          |
+| Pkgsrc        |   NetBSD  |   ✅          |
+| Apk           |   Alpine Linux |     ✅          |
+| Eopkg         |   Solus |     ✅          |
+| Rpm           |   Fedora |     ✅      |
+| Fatpak        |   Distro-agnostic | ✅ |
+| Snap          |   Distro-agnostic | ✅ |
