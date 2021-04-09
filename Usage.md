@@ -6,9 +6,9 @@
 | --no-ascii  |    | | Removes the ascii art  |
 | --no-box  |    | | Removes the box surrounding system information  |
 | --no-color | -n | | Disable colors |
-| --no-title | | Do not display a box title |
-| --no-bar-delimiter | -D | Hides the bar's delimiters |
-| --no-separator | -K | Hides the separator character |
+| --no-title | | | Do not display a box title |
+| --no-bar-delimiter | -D | | Hides the bar's delimiters |
+| --no-separator | -K | | Hides the separator character |
 | --palette  | -p   | | Display the palette |
 | --short-uptime | -U | | Shorten uptime output |
 | --short-shell | -S | | Shorten shell output |
