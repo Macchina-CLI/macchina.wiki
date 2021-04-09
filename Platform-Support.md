@@ -10,9 +10,9 @@ This table contains all the operating systems/platforms that _Macchina_ works on
 | OpenWrt       |    ✅              |
 
 # Package Manager Support <a name="pkgman-support"></a>
-_Macchina_ can display how many packages you have installed on your system, and it does in two ways:
-- The _more efficient_ way is to gather installed packages from your package manager's installation directory (if the package manager supports it, e.g. pacman, eopkg, Homebrew)
-- The _less efficient_ way is by directly querying the package manager, and this is less efficient because it requires calling specific commands.
+_Macchina_ can display how many packages you have installed on your system, and it does this through one of the two following method:
+- The _more efficient_ method is to gather installed packages from your package manager's installation directory (if the package manager supports it, e.g. pacman, eopkg, Homebrew)
+- The _less efficient_ method is by directly querying the package manager, and this is less efficient because it requires calling specific commands.
 
 |  Package Manager     | Example Platform |      Support       |
 | :-:           | :-:  |      :-:         |
