@@ -3,10 +3,11 @@ This table contains all the operating systems/platforms that _Macchina_ works on
 
 |  Platform     |      Support       |
 | :-:           |        :-:         |
-| GNU/Linux     |        ✅          |
+| GNU/Linux     |        ✅           |
 | NetBSD        |        ✅          |
 | macOS         |        ✅          |
-| Windows       |        80%     |
+| Windows       |        80%         |
+| OpenWrt       |    ✅              |
 
 # Package Manager Support <a name="pkgman-support"></a>
 _Macchina_ can display how many packages you have installed on your system, and it does in two ways:
