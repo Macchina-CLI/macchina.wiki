@@ -30,3 +30,5 @@ _Macchina_ can display how many packages you have installed on your system, and 
 | Rpm           |   Fedora |     ✅      |
 | Fatpak        |   Distro-agnostic | ✅ |
 | Snap          |   Distro-agnostic | ✅ |
+| opkg          |   OpenWrt         | ✅ |
+| pm            |   Android         | ✅ |
