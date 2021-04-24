@@ -2,7 +2,7 @@ These dependencies are __not required__ for _Macchina_ to run successfully, but 
 By choosing not to install them, the elements that require these packages, will not be printed to the terminal.
 ## 🐧 Linux
 - `wmctrl`
-- __Gentoo Only:__ `portage-utils`
+- __Gentoo__: `portage-utils`
 
 ## 🚩 NetBSD
 - `wmctrl`
