@@ -18,18 +18,18 @@ _Macchina_ can display how many packages you have installed on your system, and 
 
 - The _less efficient_ method is by directly querying the package manager, and this is less efficient because it requires calling specific commands.
 
-|  Package Manager     | Example Platform |      Support       |
-| :-:           | :-:  |      :-:         |
-| Homebrew      | macOS   |    ✅          |
-| Pacman        | Arch Linux   |    ✅          |
-| Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  |     ✅          |
-| Dpkg          |  Ubuntu, Termux  |     ✅          |
-| Xbps          |  Void Linux  |    ✅          |
-| Pkgsrc        |   NetBSD  |   ✅          |
-| Apk           |   Alpine Linux |     ✅          |
-| Eopkg         |   Solus |     ✅          |
-| Rpm           |   Fedora |     ✅      |
-| Fatpak        |   Distro-agnostic | ✅ |
-| Snap          |   Distro-agnostic | ✅ |
-| opkg          |   OpenWrt         | ✅ |
-| pm            |   Android         | ✅ |
+|  Package Manager | Example Platform  | Support |
+| :-:              | :-:               | :-:  |
+| Homebrew         | macOS             | ✅ |
+| Pacman           | Arch Linux        | ✅ |
+| Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  | ✅ |
+| Dpkg             |  Ubuntu, Termux   | ✅ |
+| Xbps             |  Void Linux       | ✅ |
+| Pkgsrc           |   NetBSD          | ✅ |
+| Apk              |   Alpine Linux    | ✅ |
+| Eopkg            |   Solus           | ✅ |
+| Rpm              |   Fedora          | ✅ |
+| Fatpak           |   Any             | ✅ |
+| Snap             |   Any             | ✅ |
+| opkg             |   OpenWrt         | ✅ |
+| pm               |   Android         | ✅ |
