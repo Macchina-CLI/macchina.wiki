@@ -25,26 +25,34 @@ Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases)
   ```
 - OpenWrt
 
-  For openwrt you need to build from source.
-  You need to install [cross](https://github.com/rust-embedded/cross) and docker first.  
-  Use the corresponding toolchain for your openwrt hardware.
+  - Prerequisites
+    - [Cross](https://github.com/rust-embedded/cross)
+    - Docker
+
+  You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your OpenWrt device.
+
   ```bash
   git clone https://github.com/macchina-cli/macchina
   cd macchina
   cross build --target mipsel-unknown-linux-musl --features=openwrt --release
   scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
   ```
+
 - Android
 
-  For android you need to build from source.
-  You need to install [cross](https://github.com/rust-embedded/cross) and docker first.  
-  Use the corresponding toolchain for your android hardware.
+  - Prerequisites
+    - [Cross](https://github.com/rust-embedded/cross)
+    - Docker
+
+  You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your Android device.
+
   ```bash
   git clone https://github.com/macchina-cli/macchina
   cd macchina
   cross build --target aarch64-linux-android --release
   ```
-  Then you can either push using adb or run it in [termux](https://termux.com/).
+
+  You can either push using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge) or run it in [Termux](https://termux.com/).
 ***
 
 ### Building from source:
