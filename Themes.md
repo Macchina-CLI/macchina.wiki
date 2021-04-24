@@ -1,10 +1,10 @@
 _Macchina_ offers built-in themes that you can switch between at any time using `--theme <Theme>`
 
-| Theme | Description  |
-|---|---|
-| Hydrogen  | Default theme |
-| Helium  | Keys are 3 letters long and bars are squared  |
-| Lithium  | Long key names and bars are angled  |
-| Beryllium | Keys are 3 letters long and bars are rounded |
-| Emoji  | Emojis :)   |
+|     Theme     | Description                                                       |
+|      ---      |      ---                                                          |
+| Hydrogen      | Classic key names + dashed separator + rounded bars               |
+| Helium        | 3 character long keys + double arrow separator + squared bars     |
+| Lithium       | Long key names + squiggly separator + angled bars                 |
+| Beryllium     | 3 character long keys + single arrow separator + rounded bars     |
+| Boron         | Long key names + dot separator + rounded bars                     |
 
