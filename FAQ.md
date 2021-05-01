@@ -18,7 +18,7 @@ By now, you know that there's two components to _macchina_: the program itself, 
 Although _macchina_ is stable for day to day use on all the platforms that we support, it is still a work in progress.
 Some features cannot be implemented without hurting the program's performance, and we try and stay away from those.
 
-Other features still haven't made it into the program, but they eventually will, see #39 for example.
+Other features still haven't made it into the program, but they eventually will, see [#39](https://github.com/Macchina-CLI/macchina/issues/39) for example.
 
 ## Dotfile/Configuration
 _macchina_ doesn't utilize a dotfile, instead, it aims to provide everything you need using the built-in flags. You can always make multiple aliases that show different output, so you don't have to dig around a file to change its looks or behavior.
