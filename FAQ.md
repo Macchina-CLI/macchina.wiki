@@ -1,5 +1,5 @@
 ## How does macchina fetch system information?
-Macchina relies on [libmacchina](https://github.com/Macchina-CLI/libmacchina) to fetch system information.
+_macchina_ relies on [libmacchina](https://github.com/Macchina-CLI/libmacchina) to fetch system information.
 
 ## Where do I file issues?
 Before I can tell you this, I must mention the two components that make up _macchina_. The first being _macchina_ itself, the program that bundles the different features provided by [libmacchina](https://github.com/Macchina-CLI/libmacchina), and displays them on your screen using all sorts of sorcery. The second component, is _libmacchina_, the library that looks around your system and fetches the information you want.
