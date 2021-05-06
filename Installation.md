@@ -40,6 +40,8 @@ scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 
 #### Android
 
+> **Option 1**
+
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
   - Docker
@@ -51,8 +53,16 @@ git clone https://github.com/macchina-cli/macchina
 cd macchina
 cross build --target aarch64-linux-android --release
 ```
+You can either push using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
 
-You can either push using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge) or run it in [Termux](https://termux.com/).
+> **Option 2**
+
+If you have [Termux](https://termux.com/) installed on your Android device, you can install Macchina using the `apt` (or `pkg`) package manager:
+
+```bash
+apt install macchina
+```
+
 ***
 
 ### 🔨 Building from source:
