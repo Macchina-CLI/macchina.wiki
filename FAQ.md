@@ -20,8 +20,8 @@ Some features cannot be implemented without hurting the program's performance, a
 
 Other features still haven't made it into the program, but they eventually will, see [#39](https://github.com/Macchina-CLI/macchina/issues/39) for example.
 
-## Dotfile/Configuration
-_macchina_ doesn't utilize a dotfile, instead, it aims to provide everything you need using the built-in flags. You can always make multiple aliases that show different output, so you don't have to dig around a file to change its looks or behavior.
+## Configuration
+Macchina looks for a configuration file in `XDG_CONFIG_HOME/macchina` and the file should be named `macchina.toml`, an example configuration file can be found within the source code ([macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/macchina.toml))
 
 ## Why is my platform not supported?
 _macchina_ and _libmacchina_ are still in their infancy, which is why we haven't implemented support for certain operating systems.
