@@ -29,7 +29,7 @@ _Macchina_ can display how many packages you have installed on your system, and 
 | Apk              |   Alpine Linux    | ✓ |
 | Eopkg            |   Solus           | ✓ |
 | Rpm              |   Fedora          | ✓ |
-| Fatpak           |   Any             | ✓ |
+| Flatpak           |   Any             | ✓ |
 | Snap             |   Any             | ✓ |
-| opkg             |   OpenWrt         | ✓ |
-| pm               |   Android         | ✓ |
+| Opkg             |   OpenWrt         | ✓ |
+| PM               |   Android         | ✓ |
