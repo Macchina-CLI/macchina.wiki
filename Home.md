@@ -9,5 +9,5 @@ It's editable, so if you'd like to make a change, go right ahead.
 - [Installation](https://github.com/grtcdr/macchina/wiki/Installation)
 - [Usage](https://github.com/grtcdr/macchina/wiki/Usage)
 - [Themes](https://github.com/grtcdr/macchina/wiki/Themes)
-- [FAQ](https://github.com/grtcdr/macchina/wiki/FAQ)
+- [Rarely Asked Questions](https://github.com/grtcdr/macchina/wiki/RAQ)
 - [Contributors](https://github.com/grtcdr/macchina/wiki/Contributors)
