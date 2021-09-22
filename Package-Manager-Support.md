@@ -9,7 +9,7 @@ _Macchina_ can display how many packages you have installed on your system, and 
 | :-:              | :-:               | :-:  |
 | Homebrew         | macOS             | ✓ |
 | Pacman           | Arch Linux        | ✓ |
-| Portage <sup>[[!]](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  | ✓ |
+| Portage <sup>[!](https://github.com/grtcdr/macchina/wiki/Dependencies)</sup> | Gentoo  | ✓ |
 | Dpkg             |  Ubuntu, Termux   | ✓ |
 | Xbps             |  Void Linux       | ✓ |
 | Pkgsrc           |   NetBSD          | ✓ |
