@@ -1,28 +1,3 @@
-### Prebuilt binaries
-Macchina offers [prebuilt binaries](https://github.com/grtcdr/macchina/releases) for __GNU/Linux__, __macOS__ and __Windows__.
-### Macchina can be installed from:
-
-#### AUR
-  ```
-  git clone https://aur.archlinux.org/macchina.git
-  cd macchina
-  makepkg -si
-  ```
-
-#### 🚩 NetBSD
-  ```
-  pkgin install macchina
-  ```
-
-#### 📦 crates.io
-  ```
-  cargo install macchina
-  ```
-
-#### 🍻 Homebrew
-  ```bash
-  brew install macchina
-  ```
 #### OpenWrt
 
 - Prerequisites
@@ -65,7 +40,7 @@ apt install macchina
 
 ***
 
-### 🔨 Building from source:
+### Building from source:
 1. Clone:
 ```
 git clone https://github.com/grtcdr/macchina
@@ -74,17 +49,20 @@ cd macchina
 
 2. Build:
 
+We don't recommending using unoptimized binaries, as you'll notice a significant drop in performance with these.
+
 - To produce an optimized binary, run:
-```
+```bash
 cargo build --release
+# macchina's binary will be placed in /target/release/
+# you can create a symlink for it, place it in your PATH, or you can run it through cargo.
+cargo run --release
 ```
 
 - To produce an unoptimized binary, run:
-```
+```bash
 cargo build
-```
-
-3. Run it!
-```
+# macchina's binary will be placed in /target/debug/
+# you can create a symlink for it, place it in your PATH, or you can run it through cargo.
 cargo run
 ```
