@@ -49,13 +49,15 @@ cd macchina
 
 2. Build:
 
-We don't recommending using unoptimized binaries, as you'll notice a significant drop in performance with these.
+For normal usage, we recommend building an optimized binary. If you plan to work on macchina, then go with unoptimized. The performance difference between the two is very noticeable, and so is the compilation time.
 
 - To produce an optimized binary, run:
 ```bash
 cargo build --release
-# macchina's binary will be placed in /target/release/
-# you can create a symlink for it, place it in your PATH, or you can run it through cargo.
+# the path to the executable is /target/release/macchina
+# the produced binary is quite huge, consider stripping it to reduce its size
+strip /target/release/macchina
+# place the binary in your PATH, or run it through cargo.
 cargo run --release
 ```
 
@@ -63,6 +65,6 @@ cargo run --release
 ```bash
 cargo build
 # macchina's binary will be placed in /target/debug/
-# you can create a symlink for it, place it in your PATH, or you can run it through cargo.
+# place the binary in your PATH, or run it through cargo.
 cargo run
 ```
