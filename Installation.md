@@ -53,8 +53,8 @@ For normal usage, we recommend building an optimized binary. If you plan to work
 
 - To produce an optimized binary, run:
 ```bash
+# macchina's binary will be placed in /target/release/
 cargo build --release
-# the path to the executable is /target/release/macchina
 # the produced binary is quite huge, consider stripping it to reduce its size
 strip /target/release/macchina
 # place the binary in your PATH, or run it through cargo.
@@ -63,8 +63,8 @@ cargo run --release
 
 - To produce an unoptimized binary, run:
 ```bash
-cargo build
 # macchina's binary will be placed in /target/debug/
+cargo build
 # place the binary in your PATH, or run it through cargo.
 cargo run
 ```
