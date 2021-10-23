@@ -1,3 +1,4 @@
+```
 USAGE:
     macchina [FLAGS] [OPTIONS]
 
@@ -50,3 +51,4 @@ OPTIONS:
             Processor, ProcessorLoad, Memory, Battery]
     -s, --spacing <spacing>                          Specify the amount of spacing between to use
     -t, --theme <theme>                              Specify the theme
+```
