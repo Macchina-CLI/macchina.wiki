@@ -2,7 +2,7 @@
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
-  - Docker
+  - [Docker](https://docs.docker.com/get-docker/)
 
 You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your OpenWrt device.
 
@@ -19,7 +19,7 @@ scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
-  - Docker
+  - [Docker](https://docs.docker.com/get-docker/)
 
 You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your Android device.
 
