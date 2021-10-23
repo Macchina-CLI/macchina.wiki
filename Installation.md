@@ -32,7 +32,7 @@ You can either push using [adb](https://developer.android.com/studio/command-lin
 
 > **Option 2**
 
-If you have [Termux](https://termux.com/) installed on your Android device, you can install Macchina using the `apt` (or `pkg`) package manager:
+If you have [Termux](https://termux.com/) installed on your Android device, you can install macchina using the `apt` (or `pkg`) package manager:
 
 ```bash
 apt install macchina
