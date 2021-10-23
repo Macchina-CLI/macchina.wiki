@@ -1,4 +1,4 @@
-_Macchina_ can display how many packages you have installed on your system, and it does this through one of the two following methods:
+_macchina_ can display how many packages you have installed on your system, and it does this through one of the two following methods:
 - The _more efficient_ method is to gather installed packages from your package manager's installation directory, or database files.
 
  The above method depends on whether the package manager utilizes such directories or database files.
