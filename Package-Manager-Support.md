@@ -5,18 +5,18 @@ _Macchina_ can display how many packages you have installed on your system, and 
 
 - The _less efficient_ method is by directly querying the package manager, we always try to avoid this because it requires calling specific commands, that usually take longer than they should.
 
-|  Package Manager | Example Platform  | Support |
+|  Package Manager | Example Platform | Support |
 | :-:              | :-:               | :-:  |
 | Homebrew         | macOS             | ✓ |
 | Pacman           | Arch Linux        | ✓ |
 | Portage          | Gentoo            | ✓ |
-| Dpkg             |  Ubuntu, Termux   | ✓ |
-| Xbps             |  Void Linux       | ✓ |
-| Pkgsrc           |   NetBSD          | ✓ |
-| Apk              |   Alpine Linux    | ✓ |
-| Eopkg            |   Solus           | ✓ |
-| Rpm              |   Fedora          | ✓ |
-| Flatpak           |   Any             | ✓ |
-| Snap             |   Any             | ✓ |
-| Opkg             |   OpenWrt         | ✓ |
-| PM               |   Android         | ✓ |
+| Dpkg             | Ubuntu, Termux    | ✓ |
+| Xbps             | Void Linux        | ✓ |
+| Pkgsrc           | NetBSD            | ✓ |
+| Apk              | Alpine Linux      | ✓ |
+| opkg             | Solus             | ✓ |
+| Rpm              | Fedora            | ✓ |
+| Flatpak          | Any               | ✓ |
+| Snap             | Any               | ✓ |
+| Opkg             | OpenWrt           | ✓ |
+| PM               | Android           | ✓ |
