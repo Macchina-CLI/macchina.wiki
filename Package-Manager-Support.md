@@ -5,6 +5,8 @@ _macchina_ can display how many packages you have installed on your system, and 
 
 - The _less efficient_ method is by directly querying the package manager. We always try and avoid this approach as it hinders performance significantly.
 
+---
+
 |  Package Manager | Example Platform | Support |
 | :---             | :---              | :-:  |
 | Homebrew         | macOS             | ✓ |
