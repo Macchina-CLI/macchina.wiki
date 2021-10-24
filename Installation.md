@@ -42,7 +42,7 @@ cd macchina
 
 2. Build:
 
-For normal usage, we recommend building an optimized binary. If you plan to work on macchina, then go with unoptimized. The performance difference between the two is very noticeable, and so is the compilation time.
+For normal usage, we recommend building an optimized binary. If you plan to work on macchina, then go with unoptimized. The performance difference between the two is very noticeable, but so is the compilation time.
 
 - To produce an optimized binary, run:
 ```bash
