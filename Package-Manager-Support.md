@@ -3,7 +3,7 @@ _macchina_ can display how many packages you have installed on your system, and 
 
  The above method depends on whether the package manager utilizes such directories or database files.
 
-- The _less efficient_ method is by directly querying the package manager, we always try to avoid this because it requires calling specific commands, that usually take longer than they should.
+- The _less efficient_ method is by directly querying the package manager. We always try and avoid this approach as it hinders performance significantly.
 
 |  Package Manager | Example Platform | Support |
 | :---             | :---              | :-:  |
