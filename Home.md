@@ -1,6 +1,4 @@
-Hey there and welcome to _macchina's_ Wiki!
-
-It's editable, so if you'd like to make a change, go right ahead.
+Welcome to _macchina's_ wiki!
 
 ## Table of Contents
 - [Installation](https://github.com/grtcdr/macchina/wiki/Installation)
