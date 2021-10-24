@@ -13,6 +13,8 @@ cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 ```
 
+---
+
 ### Building for Android
 
 - Prerequisites
