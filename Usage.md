@@ -1,8 +1,13 @@
 ```
+macchina 4.0.1
+Aziz Ben Ali <ba.tahaaziz@gmail.com>:Marvin Haschker <marvin@haschker.me>:Uttarayan Mondal <email@uttarayan.me>
+A system information fetcher, with an (unhealthy) emphasis on performance.
+
 USAGE:
     macchina [FLAGS] [OPTIONS]
 
 FLAGS:
+        --ascii-artists    Lists the original artists of the ASCII art used by macchina
     -s, --current-shell    Toggles between the current shell or the default one
     -d, --doctor           Checks the system for failures
     -e, --export-config    Prints the config file to stdout
