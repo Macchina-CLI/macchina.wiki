@@ -1,4 +1,4 @@
-#### OpenWrt
+### Building for OpenWrt
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
@@ -13,9 +13,7 @@ cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 ```
 
-#### Android
-
-> **Option 1**
+### Building for Android
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
@@ -30,17 +28,10 @@ cross build --target aarch64-linux-android --release
 ```
 You can either push using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
 
-> **Option 2**
+---
 
-If you have [Termux](https://termux.com/) installed on your Android device, you can install macchina using the `apt` (or `pkg`) package manager:
+### Building from source
 
-```bash
-apt install macchina
-```
-
-***
-
-### Building from source:
 1. Clone:
 ```
 git clone https://github.com/grtcdr/macchina
