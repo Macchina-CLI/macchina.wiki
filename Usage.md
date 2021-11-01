@@ -1,4 +1,4 @@
-```bash
+```
 macchina 5.0.0
 Aziz Ben Ali <ba.tahaaziz@gmail.com>:Marvin Haschker <marvin@haschker.me>:Uttarayan Mondal <email@uttarayan.me>
 A system information fetcher, with an (unhealthy) emphasis on performance.
