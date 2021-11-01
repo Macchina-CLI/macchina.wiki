@@ -46,7 +46,7 @@
       - LighCyan
 
 - `separator_color`:
-   - takes: __string__ (case-sensitive)_
+   - takes: __string__ _(case-sensitive)_
    - description: defines the color of the separator.
    - possible values:
       - Black
@@ -123,7 +123,7 @@
 
 ## [custom_ascii]
 - `color`:
-   - takes: __string__ (case-sensitive)_
+   - takes: __string__ _(case-sensitive)_
    - description: defines the color of custom ASCII art.
    - possible values:
       - Black
@@ -144,7 +144,7 @@
       - LighCyan
 
 - `path`:
-   - takes: __string__ (case-sensitive)_
+   - takes: __string__ _(case-sensitive)_
    - description: defines the path to a file containing custom ASCII art.
    - note: if this option is not specified, _macchina_ will default to built-in ASCII art.
 
@@ -156,7 +156,7 @@
    - description: defines whether to randomize the key colors. 
 
 - `separator_color`:
-   - takes: __string__ (case-sensitive)_
+   - takes: __string__ _(case-sensitive)_
    - description: defines whether to randomize the separator color. 
 
 ---
