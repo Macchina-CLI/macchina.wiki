@@ -25,7 +25,7 @@
    - description: defines the separator character, i.e. the character between the keys and the readouts.
 
 - `key_color`:
-   - takes: __color__ _(case-sensitive)_
+   - takes: __color__ _(case-insensitive)_
    - description: defines the color of the keys.
    - possible values:
       - Black
@@ -46,7 +46,7 @@
       - LighCyan
 
 - `separator_color`:
-   - takes: __string__ _(case-sensitive)_
+   - takes: __string__ _(case-insensitive)_
    - description: defines the color of the separator.
    - possible values:
       - Black
@@ -123,7 +123,7 @@
 
 ## [custom_ascii]
 - `color`:
-   - takes: __string__ _(case-sensitive)_
+   - takes: __string__ _(case-insensitive)_
    - description: defines the color of custom ASCII art.
    - possible values:
       - Black
