@@ -1,32 +1,23 @@
-## General Settings
-
-- `spacing`:
+- `spacing` defines the amount of cells/space to show between the separator and its neighbors.
    - takes: __integer__
-   - description: defines the amount of cells/space to show between the separator and its neighbors.
 
-- `padding`: 
+- `padding` defines the amount of padding to show.
    - takes: __integer__
-   - description: defines the amount of padding to show.
-
-- `hide_ascii`:
+   
+- `hide_ascii` to hide ASCII art.
    - takes: __boolean__
-   - description: do not display ASCII art.
 
-- `hide_bar_delimiters`:
+- `hide_bar_delimiters` to hide bar delimiters i.e. the characters that enclose the bar glyphs.
    - takes: __boolean__
-   - description: do not display bar delimiters i.e. the characters that enclose the bar glyphs.
 
-- `prefer_small_ascii`:
+- `prefer_small_ascii` to prefer smaller ASCII variants.
    - takes: __boolean__
-   - description: prefer smaller ASCII variants.
 
-- `separator`: 
+- `separator` defines the separator character, i.e. the character between the keys and the readouts.
    - takes: __string__
-   - description: defines the separator character, i.e. the character between the keys and the readouts.
 
-- `key_color`:
+- `key_color` defines the color of the keys.
    - takes: __color__ _(case-insensitive)_
-   - description: defines the color of the keys.
    - possible values:
       - Black
       - White
@@ -45,9 +36,8 @@
       - LightGreen
       - LighCyan
 
-- `separator_color`:
+- `separator_color` defines the color of the separator.
    - takes: __string__ _(case-insensitive)_
-   - description: defines the color of the separator.
    - possible values:
       - Black
       - White
@@ -66,65 +56,48 @@
       - LightGreen
       - LighCyan
 
-- `palette`:
+- `palette` display the color palette used by the terminal emulator.
    - takes: __string__ _(case-sensitive)_
-   - description: display the color palette used by the terminal emulator.
    - note: palette is only shown if it is explicitly specified in your theme.
    - possible values:
       - Dark
       - Light
       - Full
 
----
-
 ## [bar]
 
-- `glyph`:
+- `glyph` defines the glyph used to indicate the progress of bars.
    - takes: __string__
-   - description: defines the glyph used to indicate the progress of bars.
 
-- `symbol_open`:
+- `symbol_open` defines the symbol displayed at the start of bars.
    - takes: __char__
-   - description: defines the symbol displayed at the start of bars.
 
-- `symbol_close`:
+- `symbol_close` defines the symbol displayed at the end of bars.
    - takes: __char__
-   - description: defines the symbol displayed at the end of bars.
 
-- `visible`:
+- `visible` defines the visibility of bars.
    - takes: __boolean__
-   - description: defines the visibility of bars.
-
----
 
 ## [box]
 
-- `title`:
+- `title` defines the title of the box.
    - takes: __string__
-   - description: defines the title of the box.
 
-- `visible`:
+- `visible` defines the visibility of the box.
    - takes: __boolean__
-   - description: defines the visibility of the box.
-
----
 
 ## [box.inner_margin]
 
-- `x`:
+- `x` defines the amount of horizontal space between the box and the content within it.
    - takes: __string__
-   - description: defines the amount of horizontal space between the box and the content within it.
 
-- `y`:
+- `y` defines the amount of vertical space between the box and the content within it.
    - takes: __boolean__
-   - description: defines the amount of vertical space between the box and the content within it.
-
----
 
 ## [custom_ascii]
-- `color`:
+
+- `color` defines the color of custom ASCII art.
    - takes: __string__ _(case-insensitive)_
-   - description: defines the color of custom ASCII art.
    - possible values:
       - Black
       - White
@@ -143,90 +116,67 @@
       - LightGreen
       - LighCyan
 
-- `path`:
+- `path` defines the path to a file containing custom ASCII art.
    - takes: __string__ _(case-sensitive)_
-   - description: defines the path to a file containing custom ASCII art.
    - note: if this option is not specified, _macchina_ will default to built-in ASCII art.
 
----
-
 ## [randomize]
-- `key_color`:
+
+- `key_color` defines whether to randomize the key colors. 
    - takes: __boolean__
-   - description: defines whether to randomize the key colors. 
 
-- `separator_color`:
+- `separator_color` defines whether to randomize the separator color. 
    - takes: __string__ _(case-sensitive)_
-   - description: defines whether to randomize the separator color. 
-
----
 
 ## [keys]
 
-- `host`:
+- `host` defines the text of the Host key.
    - takes: __string__
-   - description: defines the text of the Host key.
 
-- `kernel`:
+- `kernel` defines the text of the Kernel key.
    - takes: __string__
-   - description: defines the text of the Kernel key.
 
-- `os`:
+- `os` defines the text of the OperatingSystem key.
    - takes: __string__
-   - description: defines the text of the OperatingSystem key.
 
-- `machine`:
+- `machine` defines the text of the Machine key.
    - takes: __string__
-   - description: defines the text of the Machine key.
 
-- `de`:
+- `de` defines the text of the DesktopEnvironment key.
    - takes: __string__
-   - description: defines the text of the DesktopEnvironment key.
 
-- `wm`:
+- `wm` defines the text of the WindowManager key.
    - takes: __string__
-   - description: defines the text of the WindowManager key.
-
-- `distro`:
+   
+- `distro` defines the text of the Distribution key.
    - takes: __string__
-   - description: defines the text of the Distribution key.
-
-- `terminal`:
+   
+- `terminal` defines the text of the Terminal key.
    - takes: __string__
-   - description: defines the text of the Terminal key.
-
-- `shell`:
+   
+- `shell` defines the text of the Shell key.
    - takes: __string__
-   - description: defines the text of the Shell key.
-
-- `local_ip`:
+   
+- `local_ip` defines the text of the LocalIP key.
    - takes: __string__
-   - description: defines the text of the LocalIP key.
-
-- `uptime`:
+   
+- `uptime` defines the text of the Uptime key.
    - takes: __string__
-   - description: defines the text of the Uptime key.
-
-- `memory`:
+   
+- `memory` defines the text of the Memory key.
    - takes: __string__
-   - description: defines the text of the Memory key.
-
-- `battery`:
+   
+- `battery` defines the text of the Battery key.
    - takes: __string__
-   - description: defines the text of the Battery key.
-
-- `backlight`:
+   
+- `backlight` defines the text of the Backlight key.
    - takes: __string__
-   - description: defines the text of the Backlight key.
-
-- `resolution`:
+   
+- `resolution` defines the text of the Resolution key.
    - takes: __string__
-   - description: defines the text of the Resolution key.
-
-- `cpu_load`:
+   
+- `cpu_load` defines the text of the ProcessorLoad key.
    - takes: __string__
-   - description: defines the text of the ProcessorLoad key.
-
-- `cpu`:
+   
+- `cpu` defines the text of the Processor key.
    - takes: __string__
-   - description: defines the text of the Processor key.
