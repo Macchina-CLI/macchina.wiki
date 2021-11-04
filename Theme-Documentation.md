@@ -58,7 +58,7 @@
 
 - `palette` display the color palette used by the terminal emulator.
    - takes: __string__ _(case-sensitive)_
-   - note: palette is only shown if it is explicitly specified in your theme.
+   - note: if this option is not specified, macchina will not show your palette.
    - possible values:
       - Dark
       - Light
