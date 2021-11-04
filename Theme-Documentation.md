@@ -17,48 +17,14 @@
    - takes: __string__
 
 - `key_color` defines the color of the keys.
-   - takes: __color__ _(case-insensitive)_
-   - possible values:
-      - Black
-      - White
-      - Red 
-      - Green
-      - Blue
-      - Yellow
-      - Magenta
-      - Green
-      - Cyan
-      - LightRed 
-      - LightGreen
-      - LightBlue
-      - LightYellow
-      - LightMagenta
-      - LightGreen
-      - LighCyan
+   - takes: [__color__](#color-values) _(case-insensitive)_
 
 - `separator_color` defines the color of the separator.
-   - takes: __string__ _(case-insensitive)_
-   - possible values:
-      - Black
-      - White
-      - Red 
-      - Green
-      - Blue
-      - Yellow
-      - Magenta
-      - Green
-      - Cyan
-      - LightRed 
-      - LightGreen
-      - LightBlue
-      - LightYellow
-      - LightMagenta
-      - LightGreen
-      - LighCyan
+   - takes: [__color__](#color-values) _(case-insensitive)_
 
 - `palette` display the color palette used by the terminal emulator.
    - takes: __string__ _(case-sensitive)_
-   - note: if this option is not specified, macchina will not show your palette.
+   - note: if this option is not specified, _macchina_ will not show your palette.
    - possible values:
       - Dark
       - Light
@@ -97,24 +63,7 @@
 ## [custom_ascii]
 
 - `color` defines the color of custom ASCII art.
-   - takes: __string__ _(case-insensitive)_
-   - possible values:
-      - Black
-      - White
-      - Red 
-      - Green
-      - Blue
-      - Yellow
-      - Magenta
-      - Green
-      - Cyan
-      - LightRed 
-      - LightGreen
-      - LightBlue
-      - LightYellow
-      - LightMagenta
-      - LightGreen
-      - LighCyan
+   - takes: [__color__](#color-values) _(case-insensitive)_
 
 - `path` defines the path to a file containing custom ASCII art.
    - takes: __string__ _(case-sensitive)_
@@ -180,3 +129,22 @@
    
 - `cpu` defines the text of the Processor key.
    - takes: __string__
+
+# Color Values
+
+- Black
+- White
+- Red 
+- Green
+- Blue
+- Yellow
+- Magenta
+- Green
+- Cyan
+- LightRed 
+- LightGreen
+- LightBlue
+- LightYellow
+- LightMagenta
+- LightGreen
+- LighCyan
