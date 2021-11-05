@@ -22,7 +22,7 @@
 - `separator_color` defines the color of the separator.
    - takes: [__color__](#color-values) _(case-insensitive)_
 
-- `palette` display the color palette used by the terminal emulator.
+- `palette` to display the color palette used by the terminal emulator.
    - takes: __string__ _(case-sensitive)_
    - note: if this option is not specified, _macchina_ will not show your palette.
    - possible values:
