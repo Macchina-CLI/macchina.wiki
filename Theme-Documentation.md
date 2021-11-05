@@ -55,10 +55,10 @@
 ## [box.inner_margin]
 
 - `x` defines the amount of horizontal space between the box and the content within it.
-   - takes: __string__
+   - takes: __integer__
 
 - `y` defines the amount of vertical space between the box and the content within it.
-   - takes: __boolean__
+   - takes: __integer__
 
 ## [custom_ascii]
 
@@ -75,7 +75,7 @@
    - takes: __boolean__
 
 - `separator_color` defines whether to randomize the separator color. 
-   - takes: __string__ _(case-sensitive)_
+   - takes: __boolean__ _(case-sensitive)_
 
 ## [keys]
 
