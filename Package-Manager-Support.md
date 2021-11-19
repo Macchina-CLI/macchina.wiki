@@ -1,7 +1,7 @@
 The following is a list of supported package managers, i.e. those that macchina can give you information about:
 
 |  Package Manager | Example Platform | Support |
-| :---             | :---             | :-----: |
+| ---:             | :---             | :-----: |
 | Homebrew         | macOS            |    ✓    |
 | pacman           | Arch Linux       |    ✓    |
 | pkgsrc           | NetBSD           |    ✓    |
