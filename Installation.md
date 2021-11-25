@@ -28,7 +28,7 @@ git clone https://github.com/macchina-cli/macchina
 cd macchina
 cross build --target aarch64-linux-android --release
 ```
-You can either push using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
+You can push the executable to your Android device using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
 
 ---
 
