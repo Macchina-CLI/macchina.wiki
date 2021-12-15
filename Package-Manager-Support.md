@@ -1,4 +1,4 @@
-The following is a list of supported package managers, i.e. those that macchina can give you information about:
+The following is a list of **natively** supported package managers, i.e. those that macchina can give you information about:
 
 |  Package Manager | Example Platform | Support |
 | ---:             | :---             | :-----: |
