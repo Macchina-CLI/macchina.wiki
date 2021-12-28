@@ -64,13 +64,29 @@ makepkg -si
 
 ---
 
-### Building for OpenWrt
+### Build for Android
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
   - [Docker](https://docs.docker.com/get-docker/)
 
-You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your OpenWrt device.
+Make sure to replace the `--target` value with the corresponding toolchain for your Android device.
+
+```bash
+git clone https://github.com/macchina-cli/macchina
+cd macchina
+cross build --target aarch64-linux-android --release
+```
+
+You can push the executable to your Android device using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
+
+### Build for OpenWrt
+
+- Prerequisites
+  - [Cross](https://github.com/rust-embedded/cross)
+  - [Docker](https://docs.docker.com/get-docker/)
+
+Make sure to replace the `--target` value with the corresponding toolchain for your OpenWrt device.
 
 ```bash
 git clone https://github.com/macchina-cli/macchina
@@ -79,24 +95,7 @@ cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 ```
 
-### Building for Android
-
-- Prerequisites
-  - [Cross](https://github.com/rust-embedded/cross)
-  - [Docker](https://docs.docker.com/get-docker/)
-
-You'll need to build from source, make sure to replace the `--target` value with the corresponding toolchain for your Android device.
-
-```bash
-git clone https://github.com/macchina-cli/macchina
-cd macchina
-cross build --target aarch64-linux-android --release
-```
-You can push the executable to your Android device using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
-
----
-
-### Building from source
+#### Build for everything else
 
 1. Clone:
 ```
