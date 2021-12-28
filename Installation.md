@@ -1,5 +1,18 @@
 Looking to build from source? [Follow this link](https://github.com/Macchina-CLI/macchina/wiki/Installation#building-from-source).
 
+### Runtime dependencies
+
+You may choose to install the following **optional** dependencies:
+
+**Linux**:
+
+- [wmctrl]
+
+**NetBSD**:
+
+- [wmctrl]
+
+
 ### Cargo
 
 ```
@@ -65,6 +78,13 @@ makepkg -si
 ---
 
 ### Building from source
+
+#### Build dependencies
+
+The following are required dependencies if you're building from source or
+installing through `cargo`:
+
+- [libgit2](https://pkgs.org/download/libgit2)
 
 #### Build for Android
 
