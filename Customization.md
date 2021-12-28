@@ -3,7 +3,7 @@
 Themes are **TOML** files that describe the layout and styling of
 _macchina_. See [Hydrogen.toml](contrib/themes/Hydrogen.toml) as an example.
 
-[Read the documentation](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.7.adoc) for in-depth information on the available customization options.
+Read the [theming documentation](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.7.adoc) for in-depth information on the available customization options.
 
 ### Place your theme
 
@@ -22,7 +22,7 @@ To start using your theme:
 
 2. If all goes well, you should see one or more themes listed.
 
-3. In [macchina.toml](doc/macchina.toml), set `theme` to one of the listed
+3. In your [macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/doc/macchina.toml), set `theme` to one of the listed
    themes, e.g.:
 
 ```bash
