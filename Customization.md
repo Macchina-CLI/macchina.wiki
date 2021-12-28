@@ -1,4 +1,4 @@
-Looking for theme documentation? [Well, have a look](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.7.adoc).
+Looking to create your very own theme? [Read the documentation](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.7.adoc).
 
 Themes are **TOML** files that describe the layout and styling of
 _macchina_. See [Hydrogen.toml](contrib/themes/Hydrogen.toml) as an example.
