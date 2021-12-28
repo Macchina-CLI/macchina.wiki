@@ -1,3 +1,69 @@
+Looking to build from source? [Follow this link](https://github.com/Macchina-CLI/macchina/wiki/Installation#building-from-source).
+
+### Cargo
+
+```
+cargo install macchina
+```
+
+### Pkgsrc
+
+```
+pkgin install macchina
+```
+
+### openSUSE Tumbleweed
+
+```
+zypper in macchina
+```
+
+### Homebrew
+
+```
+brew install macchina
+```
+
+### Termux
+
+```
+pkg install macchina
+```
+
+### Windows
+
+```
+scoop install macchina
+```
+
+### Nix
+
+- Where `<channel>` is `nixpkgs` or `nixos`:
+
+```bash
+nix-env -iA <channel>.macchina
+```
+
+### Arch Linux
+
+- _Option 1:_ Use the AUR package that pulls and installs the latest release:
+
+```bash
+git clone https://aur.archlinux.org/macchina.git
+cd macchina
+makepkg -si
+```
+
+- _Option 2:_ Use the AUR package that pulls and installs from upstream:
+
+```bash
+git clone https://aur.archlinux.org/macchina-git.git
+cd macchina
+makepkg -si
+```
+
+---
+
 ### Building for OpenWrt
 
 - Prerequisites
@@ -12,8 +78,6 @@ cd macchina
 cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 ```
-
----
 
 ### Building for Android
 
