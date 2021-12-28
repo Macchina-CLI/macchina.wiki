@@ -6,12 +6,11 @@ You may choose to install the following **optional** dependencies:
 
 **Linux**:
 
-- [wmctrl]
+- wmctrl
 
 **NetBSD**:
 
-- [wmctrl]
-
+- wmctrl
 
 ### Cargo
 
