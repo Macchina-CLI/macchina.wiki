@@ -64,6 +64,8 @@ makepkg -si
 
 ---
 
+### Building from source
+
 #### Build for Android
 
 - Prerequisites
