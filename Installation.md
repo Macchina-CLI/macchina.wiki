@@ -64,7 +64,7 @@ makepkg -si
 
 ---
 
-### Build for Android
+#### Build for Android
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
@@ -80,7 +80,7 @@ cross build --target aarch64-linux-android --release
 
 You can push the executable to your Android device using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
 
-### Build for OpenWrt
+#### Build for OpenWrt
 
 - Prerequisites
   - [Cross](https://github.com/rust-embedded/cross)
