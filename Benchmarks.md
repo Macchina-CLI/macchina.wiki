@@ -1,6 +1,6 @@
 _macchina_ is **lightning fast**, see for yourself:
 
-> Execution time is measured using [hyperfine](https://github.com/sharkdp/hyperfine) 
+> Execution time is measured using [hyperfine](https://github.com/sharkdp/hyperfine).
 >
 > Please note that benchmarks can differ due to variations at the software and/or hardware level.
 
