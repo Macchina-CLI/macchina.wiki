@@ -1,4 +1,4 @@
-Looking for all the command-line options? [Follow me](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.1.adoc)
+- Looking for all the command-line options? [Follow me](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.1.adoc)
 
 The configuration file defines the behavior of macchina, it does not allow for
 much customization. See [macchina.toml](doc/macchina.toml) as an example.
