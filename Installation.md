@@ -85,6 +85,13 @@ installing through `cargo`:
 
 - [libgit2](https://pkgs.org/download/libgit2)
 
+Quicklinks:
+- [Build for Android](https://github.com/Macchina-CLI/macchina/wiki/Installation#build-for-android)
+- [Build for OpenWrt](https://github.com/Macchina-CLI/macchina/wiki/Installation#build-for-openwrt)
+- [Build for everything else](https://github.com/Macchina-CLI/macchina/wiki/Installation#build-for-everything-else)
+
+---
+
 #### Build for Android
 
 - Prerequisites
@@ -101,6 +108,8 @@ cross build --target aarch64-linux-android --release
 
 You can push the executable to your Android device using [adb](https://developer.android.com/studio/command-line/adb) (Android Debug Bridge).
 
+---
+
 #### Build for OpenWrt
 
 - Prerequisites
@@ -115,6 +124,8 @@ cd macchina
 cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 ```
+
+---
 
 #### Build for everything else
 
