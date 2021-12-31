@@ -1,4 +1,4 @@
-Looking to build from source? [Follow this link](https://github.com/Macchina-CLI/macchina/wiki/Installation#building-from-source).
+Looking to build from source? [Follow me](https://github.com/Macchina-CLI/macchina/wiki/Installation#building-from-source).
 
 ### Runtime dependencies
 
