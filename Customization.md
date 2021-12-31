@@ -18,7 +18,7 @@ you need to place them in:
 
 To start using your theme:
 
-1. Run `macchina --list-themes` to verify that macchina has listed your theme.
+1. Run `macchina --list-themes` to verify that _macchina_ has listed your theme.
 
 2. If all goes well, you should see one or more themes listed.
 
