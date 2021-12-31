@@ -1,7 +1,7 @@
 ### Create your theme
 
 Themes are **TOML** files that describe the layout and styling of
-_macchina_. See [Hydrogen.toml](contrib/themes/Hydrogen.toml) as an example.
+_macchina_. See [Hydrogen.toml](https://github.com/Macchina-CLI/macchina/blob/main/contrib/themes/Hydrogen.toml) as an example.
 
 Read the [theming documentation](https://github.com/Macchina-CLI/macchina/blob/main/doc/adoc/macchina.7.adoc) for in-depth information on the available customization options.
 
