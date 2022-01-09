@@ -22,7 +22,7 @@ To start using your theme:
 
 2. If all goes well, you should see one or more themes listed.
 
-3. In your [macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/doc/macchina.toml), set `theme` to one of the listed
+3. In your [macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/macchina.toml), set `theme` to one of the listed
    themes, e.g.:
 
 ```bash
