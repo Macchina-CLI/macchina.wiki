@@ -1,3 +1,3 @@
-[Wiki Home](https://github.com/grtcdr/macchina/wiki)
+- 📰 [Wiki Home](https://github.com/grtcdr/macchina/wiki) 
 
-[Project Home](https://github.com/grtcdr/macchina)
+- 🛖 [Project Home](https://github.com/grtcdr/macchina) 
