@@ -26,8 +26,9 @@ _macchina_ is **lightning fast**, see for yourself:
 
 ## NetBSD
 
-This benchmark was performed inside a virtual machine on an _Intel® Core™
-i5-8265U_.
+This benchmark was performed 
+- in a [kernel virtual machine](https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine)
+- on an _Intel® Core™ i5-8265U_.
 
 | Command    |  Mean [ms] | Min [ms] | Max [ms] |
 | :--------- | ---------: | -------: | -------: |
