@@ -1,8 +1,12 @@
-_macchina_ is **lightning fast**, see for yourself:
+
 
 > **Execution time** is measured using [hyperfine](https://github.com/sharkdp/hyperfine).
 >
-> Please keep in mind that benchmarks may (significantly) differ due to variations at the software and/or hardware level.
+> Please keep in mind that **benchmarks may** (significantly) **differ** due to variations at the software and/or hardware level.
+>
+> If you want to help out, install hyperfine, re-run the benchmarks for the platforms that are not up to date, and edit this wiki page. Don't forget to check the boxes!
+
+_macchina_ is **lightning fast**, see for yourself:
 
 ## Linux
 
