@@ -32,7 +32,7 @@ _macchina_ is **lightning fast**, see for yourself:
 
 This benchmark was performed 
 - in a [kernel virtual machine](https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine)
-- on an _Intel® Core™ i5-8265U_.
+- on an _Intel® Core™ i5-8265U_
 
 | Command    |  Mean [ms] | Min [ms] | Max [ms] |
 | :--------- | ---------: | -------: | -------: |
