@@ -1,7 +1,6 @@
 - Looking for all the command-line options? [Follow me](https://github.com/Macchina-CLI/macchina/blob/main/doc/macchina.1.scd)
 
-The configuration file defines the behavior of _macchina_, it does not allow for
-much customization. See [macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/macchina.toml) as an example.
+The configuration file allows you to modify the behavior of _macchina_. See [macchina.toml](https://github.com/Macchina-CLI/macchina/blob/main/macchina.toml) as an example. If you'd like to customize _macchina's_ looks, then the [customization wiki page](https://github.com/Macchina-CLI/macchina/wiki/Customization) is where you want to be.
 
 In order for _macchina_ to be able to read the configuration file, you need to
 place `macchina.toml` in:
