@@ -5,7 +5,7 @@ The configuration file allows you to modify the behavior of _macchina_. See [mac
 In order for _macchina_ to be able to read the configuration file, you need to
 place `macchina.toml` in:
 
-- `$XDG_CONFIG_HOME/macchina/` on Linux and the BSDs.
+- `~/.config/macchina/` on Linux and the BSDs. (or `$XDG_CONFIG_HOME/macchina/` if set)
 - `$HOME/.config/macchina/` on macOS.
 - `%AppData%/macchina/` on Windows.
 
