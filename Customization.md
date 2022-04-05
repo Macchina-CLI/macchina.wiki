@@ -14,7 +14,7 @@ you need to place them in:
 - `$HOME/.config/macchina/themes/` on macOS.
 - `%AppData%/macchina/themes/` on Windows.
 
-> You are not limited in the amount of themes you can set.
+> You are not limited in the amount of themes you can create.
 
 ### Use your theme
 
