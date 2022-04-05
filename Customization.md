@@ -10,7 +10,7 @@ Read the [theming documentation](https://github.com/Macchina-CLI/macchina/blob/m
 In order for _macchina_ to be able to find your themes,
 you need to place them in:
 
-- `~.config/macchina/themes/` on Linux and the BSDs. (or `$XDG_CONFIG_HOME/macchina/themes` if set)
+- `~/.config/macchina/themes/` on Linux and the BSDs. (or `$XDG_CONFIG_HOME/macchina/themes` if set)
 - `$HOME/.config/macchina/themes/` on macOS.
 - `%AppData%/macchina/themes/` on Windows.
 
