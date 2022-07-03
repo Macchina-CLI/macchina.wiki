@@ -52,11 +52,11 @@ scoop install macchina
 
 ### Nix
 
-- Where `<channel>` is `nixpkgs` or `nixos`:
-
 ```bash
 nix-env -iA <channel>.macchina
 ```
+
+> `<channel>` can either be `nixpkgs` or `nixos`
 
 ### Arch Linux
 
