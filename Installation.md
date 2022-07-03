@@ -2,7 +2,7 @@ Looking to build from source? [Follow me](https://github.com/Macchina-CLI/macchi
 
 ### Runtime dependencies
 
-You may choose to install the following **optional** dependencies:
+You may choose to install the following **optional** runtime dependencies:
 
 **Linux**:
 
