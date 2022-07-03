@@ -12,6 +12,8 @@ You may choose to install the following **optional** dependencies:
 
 - wmctrl
 
+---
+
 ### Cargo
 
 ```
