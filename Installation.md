@@ -58,6 +58,12 @@ nix-env -iA <channel>.macchina
 
 > `<channel>` can either be `nixpkgs` or `nixos`
 
+### Guix
+
+```bash
+guix install macchina
+```
+
 ### Arch Linux
 
 - _Option 1:_ Use the AUR package that pulls and installs the latest release:
