@@ -66,20 +66,8 @@ guix install macchina
 
 ### Arch Linux
 
-- _Option 1:_ Use the AUR package that pulls and installs the latest release:
-
 ```bash
-git clone https://aur.archlinux.org/macchina.git
-cd macchina
-makepkg -si
-```
-
-- _Option 2:_ Use the AUR package that pulls and installs from upstream:
-
-```bash
-git clone https://aur.archlinux.org/macchina-git.git
-cd macchina
-makepkg -si
+pacman -S macchina
 ```
 
 ---
