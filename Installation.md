@@ -127,7 +127,7 @@ scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
 
 1. Clone:
 ```
-git clone https://github.com/grtcdr/macchina
+git clone --recurse-submodules https://github.com/grtcdr/macchina
 cd macchina
 ```
 
