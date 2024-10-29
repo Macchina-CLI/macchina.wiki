@@ -14,12 +14,6 @@ You may choose to install the following **optional** dependencies:
 
 ---
 
-### Cargo
-
-```
-cargo install macchina
-```
-
 ### Pkgsrc
 
 ```
@@ -69,6 +63,16 @@ guix install macchina
 ```bash
 pacman -S macchina
 ```
+
+### Cargo
+
+> This method is **discontinued until further notice**, see [this comment][comment] for more information.
+
+```
+cargo install macchina
+```
+
+[comment]: https://github.com/Macchina-CLI/macchina/issues/332#issuecomment-2444334299
 
 ---
 
