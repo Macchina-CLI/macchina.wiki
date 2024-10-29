@@ -66,7 +66,7 @@ pacman -S macchina
 
 ### Cargo
 
-> This method is **discontinued until further notice**, see [this comment][comment] for more information.
+> This method is **discontinued until further notice**, see [this comment][comment] for more information, please use the other listed installation methods.
 
 ```
 cargo install macchina
