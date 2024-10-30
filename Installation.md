@@ -101,7 +101,7 @@ Quicklinks:
 Make sure to replace the `--target` value with the corresponding toolchain for your Android device.
 
 ```bash
-git clone https://github.com/macchina-cli/macchina
+git clone --recurse-submodules https://github.com/macchina-cli/macchina
 cd macchina
 cross build --target aarch64-linux-android --release
 ```
@@ -119,7 +119,7 @@ You can push the executable to your Android device using [adb](https://developer
 Make sure to replace the `--target` value with the corresponding toolchain for your OpenWrt device.
 
 ```bash
-git clone https://github.com/macchina-cli/macchina
+git clone --recurse-submodules https://github.com/macchina-cli/macchina
 cd macchina
 cross build --target mipsel-unknown-linux-musl --features=openwrt --release
 scp target/mipsel-unknown-linux-musl/release/macchina root@192.168.1.1:~/
