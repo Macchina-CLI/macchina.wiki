@@ -66,13 +66,9 @@ pacman -S macchina
 
 ### Cargo
 
-> This method is **discontinued until further notice**, see [this comment][comment] for more information, please use the other listed installation methods.
-
 ```
 cargo install macchina
 ```
-
-[comment]: https://github.com/Macchina-CLI/macchina/issues/332#issuecomment-2444334299
 
 ---
 
