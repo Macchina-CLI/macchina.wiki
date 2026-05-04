@@ -11,6 +11,7 @@ The following is a list of **natively** supported package managers, i.e. those t
 | opkg             | Solus            |    ✓    |
 | portage          | Gentoo           |    ✓    |
 | rpm              | Fedora           |    ✓    |
+| nix              | NixOS            |    ✓    |
 | opkg             | OpenWrt          |    ✓    |
 | PM               | Android          |    ✓    |
 | Flatpak          | Any              |    ✓    |
